@@ -1,0 +1,50 @@
+{
+  "strategy": "shadow",
+  "started": "2026-11-22T15:51:18.012585+00:00",
+  "finished": "2026-11-22T15:51:48.004876+00:00",
+  "checks": {
+    "no_http_errors": true,
+    "baseline_v1": true,
+    "client_v1": true,
+    "mirrored_gets_in_v2_logs": true
+  },
+  "phases": {
+    "baseline": {
+      "requests": 300,
+      "versions": {
+        "v1": 300
+      },
+      "groups": {
+        "default": {
+          "v1": 300
+        }
+      },
+      "errors": 0
+    },
+    "switching": {
+      "requests": 71,
+      "versions": {
+        "v1": 71
+      },
+      "groups": {
+        "default": {
+          "v1": 71
+        }
+      },
+      "errors": 0
+    },
+    "shadow": {
+      "requests": 303,
+      "versions": {
+        "v1": 303
+      },
+      "groups": {
+        "default": {
+          "v1": 303
+        }
+      },
+      "errors": 0
+    }
+  },
+  "verified": true
+}

@@ -1,0 +1,24 @@
+2026-11-22T15:49:36.623781+00:00 $ kubectl apply -f /mnt/d/localss/locals/k8s/deploy-strategies/00-gatewayclass.yaml
+gatewayclass.gateway.networking.k8s.io/eg unchanged
+2026-11-22T15:49:37.002291+00:00 $ kubectl apply -f /mnt/d/localss/locals/k8s/deploy-strategies/01-gateway.yaml
+gateway.gateway.networking.k8s.io/locals-gateway configured
+2026-11-22T15:49:37.401716+00:00 $ kubectl apply -f /mnt/d/localss/locals/k8s/deploy-strategies/02-httproute.yaml
+httproute.gateway.networking.k8s.io/locals-route configured
+2026-11-22T15:49:37.728983+00:00 $ kubectl apply -f /mnt/d/localss/locals/k8s/06-backend.yaml
+service/app unchanged
+deployment.apps/app unchanged
+2026-11-22T15:49:38.034264+00:00 $ kubectl apply -f /mnt/d/localss/locals/k8s/deploy-strategies/app/app-v1.yaml
+service/app-v1 unchanged
+2026-11-22T15:49:38.370800+00:00 $ kubectl apply -f /mnt/d/localss/locals/k8s/deploy-strategies/app/app-v2.yaml
+service/app-v2 unchanged
+deployment.apps/app-v2 unchanged
+2026-11-22T15:49:38.539265+00:00 deployment "app" successfully rolled out
+2026-11-22T15:49:38.697493+00:00 deployment "app-v2" successfully rolled out
+2026-11-22T15:49:52.445599+00:00 $ kubectl apply -f /mnt/d/localss/locals/k8s/deploy-strategies/strategies/canary/httproute-90-10.yaml
+httproute.gateway.networking.k8s.io/locals-route configured
+2026-11-22T15:50:07.494121+00:00 $ kubectl apply -f /mnt/d/localss/locals/k8s/deploy-strategies/strategies/canary/httproute-50-50.yaml
+httproute.gateway.networking.k8s.io/locals-route configured
+2026-11-22T15:50:22.166895+00:00 $ kubectl apply -f /mnt/d/localss/locals/k8s/deploy-strategies/strategies/canary/httproute-0-100.yaml
+httproute.gateway.networking.k8s.io/locals-route configured
+2026-11-22T15:50:39.149554+00:00 $ kubectl apply -f /mnt/d/localss/locals/k8s/deploy-strategies/02-httproute.yaml
+httproute.gateway.networking.k8s.io/locals-route configured

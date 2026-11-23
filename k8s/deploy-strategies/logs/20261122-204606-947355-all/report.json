@@ -1,0 +1,330 @@
+{
+  "verified": true,
+  "strategies": [
+    {
+      "strategy": "rolling",
+      "started": "2026-11-22T15:46:34.457607+00:00",
+      "finished": "2026-11-22T15:48:32.337652+00:00",
+      "checks": {
+        "no_http_errors": true,
+        "baseline_v1": true,
+        "overlap_v1_v2": true,
+        "completed_v2": true
+      },
+      "phases": {
+        "baseline": {
+          "requests": 307,
+          "versions": {
+            "v1": 307
+          },
+          "groups": {
+            "default": {
+              "v1": 307
+            }
+          },
+          "errors": 0
+        },
+        "rollout": {
+          "requests": 1159,
+          "versions": {
+            "v1": 679,
+            "v2": 480
+          },
+          "groups": {
+            "default": {
+              "v1": 679,
+              "v2": 480
+            }
+          },
+          "errors": 0
+        },
+        "v2": {
+          "requests": 303,
+          "versions": {
+            "v2": 303
+          },
+          "groups": {
+            "default": {
+              "v2": 303
+            }
+          },
+          "errors": 0
+        }
+      },
+      "verified": true
+    },
+    {
+      "strategy": "blue-green",
+      "started": "2026-11-22T15:48:36.888991+00:00",
+      "finished": "2026-11-22T15:49:36.225966+00:00",
+      "checks": {
+        "no_http_errors": true,
+        "baseline_v1": true,
+        "blue_v1": true,
+        "green_v2": true,
+        "rollback_v1": true
+      },
+      "phases": {
+        "baseline": {
+          "requests": 302,
+          "versions": {
+            "v1": 302
+          },
+          "groups": {
+            "default": {
+              "v1": 302
+            }
+          },
+          "errors": 0
+        },
+        "switching": {
+          "requests": 200,
+          "versions": {
+            "v1": 132,
+            "v2": 68
+          },
+          "groups": {
+            "default": {
+              "v1": 132,
+              "v2": 68
+            }
+          },
+          "errors": 0
+        },
+        "blue-v1": {
+          "requests": 304,
+          "versions": {
+            "v1": 304
+          },
+          "groups": {
+            "default": {
+              "v1": 304
+            }
+          },
+          "errors": 0
+        },
+        "green-v2": {
+          "requests": 303,
+          "versions": {
+            "v2": 303
+          },
+          "groups": {
+            "default": {
+              "v2": 303
+            }
+          },
+          "errors": 0
+        },
+        "rollback-v1": {
+          "requests": 304,
+          "versions": {
+            "v1": 304
+          },
+          "groups": {
+            "default": {
+              "v1": 304
+            }
+          },
+          "errors": 0
+        }
+      },
+      "verified": true
+    },
+    {
+      "strategy": "canary",
+      "started": "2026-11-22T15:49:39.890134+00:00",
+      "finished": "2026-11-22T15:50:39.293780+00:00",
+      "checks": {
+        "no_http_errors": true,
+        "baseline_v1": true,
+        "90-10": true,
+        "50-50": true,
+        "0-100": true
+      },
+      "phases": {
+        "baseline": {
+          "requests": 305,
+          "versions": {
+            "v1": 305
+          },
+          "groups": {
+            "default": {
+              "v1": 305
+            }
+          },
+          "errors": 0
+        },
+        "switching": {
+          "requests": 200,
+          "versions": {
+            "v1": 104,
+            "v2": 96
+          },
+          "groups": {
+            "default": {
+              "v1": 104,
+              "v2": 96
+            }
+          },
+          "errors": 0
+        },
+        "90-10": {
+          "requests": 305,
+          "versions": {
+            "v1": 275,
+            "v2": 30
+          },
+          "groups": {
+            "default": {
+              "v1": 275,
+              "v2": 30
+            }
+          },
+          "errors": 0,
+          "v2_percent": 9.84
+        },
+        "50-50": {
+          "requests": 305,
+          "versions": {
+            "v1": 156,
+            "v2": 149
+          },
+          "groups": {
+            "default": {
+              "v1": 156,
+              "v2": 149
+            }
+          },
+          "errors": 0,
+          "v2_percent": 48.85
+        },
+        "0-100": {
+          "requests": 304,
+          "versions": {
+            "v2": 304
+          },
+          "groups": {
+            "default": {
+              "v2": 304
+            }
+          },
+          "errors": 0,
+          "v2_percent": 100.0
+        }
+      },
+      "verified": true
+    },
+    {
+      "strategy": "ab",
+      "started": "2026-11-22T15:50:43.416441+00:00",
+      "finished": "2026-11-22T15:51:13.423994+00:00",
+      "checks": {
+        "no_http_errors": true,
+        "baseline_v1": true,
+        "default_v1": true,
+        "beta_v2": true
+      },
+      "phases": {
+        "baseline": {
+          "requests": 302,
+          "versions": {
+            "v1": 302
+          },
+          "groups": {
+            "default": {
+              "v1": 151
+            },
+            "beta": {
+              "v1": 151
+            }
+          },
+          "errors": 0
+        },
+        "switching": {
+          "requests": 65,
+          "versions": {
+            "v1": 38,
+            "v2": 27
+          },
+          "groups": {
+            "default": {
+              "v1": 33
+            },
+            "beta": {
+              "v1": 5,
+              "v2": 27
+            }
+          },
+          "errors": 0
+        },
+        "ab": {
+          "requests": 304,
+          "versions": {
+            "v2": 152,
+            "v1": 152
+          },
+          "groups": {
+            "beta": {
+              "v2": 152
+            },
+            "default": {
+              "v1": 152
+            }
+          },
+          "errors": 0
+        }
+      },
+      "verified": true
+    },
+    {
+      "strategy": "shadow",
+      "started": "2026-11-22T15:51:18.012585+00:00",
+      "finished": "2026-11-22T15:51:48.004876+00:00",
+      "checks": {
+        "no_http_errors": true,
+        "baseline_v1": true,
+        "client_v1": true,
+        "mirrored_gets_in_v2_logs": true
+      },
+      "phases": {
+        "baseline": {
+          "requests": 300,
+          "versions": {
+            "v1": 300
+          },
+          "groups": {
+            "default": {
+              "v1": 300
+            }
+          },
+          "errors": 0
+        },
+        "switching": {
+          "requests": 71,
+          "versions": {
+            "v1": 71
+          },
+          "groups": {
+            "default": {
+              "v1": 71
+            }
+          },
+          "errors": 0
+        },
+        "shadow": {
+          "requests": 303,
+          "versions": {
+            "v1": 303
+          },
+          "groups": {
+            "default": {
+              "v1": 303
+            }
+          },
+          "errors": 0
+        }
+      },
+      "verified": true
+    }
+  ]
+}

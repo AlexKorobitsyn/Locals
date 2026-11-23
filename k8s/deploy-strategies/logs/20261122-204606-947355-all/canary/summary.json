@@ -1,0 +1,84 @@
+{
+  "strategy": "canary",
+  "started": "2026-11-22T15:49:39.890134+00:00",
+  "finished": "2026-11-22T15:50:39.293780+00:00",
+  "checks": {
+    "no_http_errors": true,
+    "baseline_v1": true,
+    "90-10": true,
+    "50-50": true,
+    "0-100": true
+  },
+  "phases": {
+    "baseline": {
+      "requests": 305,
+      "versions": {
+        "v1": 305
+      },
+      "groups": {
+        "default": {
+          "v1": 305
+        }
+      },
+      "errors": 0
+    },
+    "switching": {
+      "requests": 200,
+      "versions": {
+        "v1": 104,
+        "v2": 96
+      },
+      "groups": {
+        "default": {
+          "v1": 104,
+          "v2": 96
+        }
+      },
+      "errors": 0
+    },
+    "90-10": {
+      "requests": 305,
+      "versions": {
+        "v1": 275,
+        "v2": 30
+      },
+      "groups": {
+        "default": {
+          "v1": 275,
+          "v2": 30
+        }
+      },
+      "errors": 0,
+      "v2_percent": 9.84
+    },
+    "50-50": {
+      "requests": 305,
+      "versions": {
+        "v1": 156,
+        "v2": 149
+      },
+      "groups": {
+        "default": {
+          "v1": 156,
+          "v2": 149
+        }
+      },
+      "errors": 0,
+      "v2_percent": 48.85
+    },
+    "0-100": {
+      "requests": 304,
+      "versions": {
+        "v2": 304
+      },
+      "groups": {
+        "default": {
+          "v2": 304
+        }
+      },
+      "errors": 0,
+      "v2_percent": 100.0
+    }
+  },
+  "verified": true
+}

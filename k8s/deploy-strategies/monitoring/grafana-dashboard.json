@@ -1,0 +1,127 @@
+{
+  "title": "Locals: стратегии развёртывания",
+  "uid": "locals-deploy-strategies",
+  "schemaVersion": 39,
+  "version": 1,
+  "editable": true,
+  "graphTooltip": 1,
+  "refresh": "5s",
+  "time": {
+    "from": "now-30m",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "RPS запросов версии по релизам",
+      "description": "Только GET /api/v1/health/version. Окно rate — 1 минута. При Shadow учитываются и основной запрос, и копия.",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "locals-victoriametrics"
+      },
+      "gridPos": {
+        "h": 12,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "drawStyle": "line",
+            "lineWidth": 2,
+            "fillOpacity": 15,
+            "showPoints": "never",
+            "stacking": {
+              "mode": "none"
+            }
+          },
+          "unit": "reqps",
+          "min": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull",
+            "max"
+          ]
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "desc"
+        }
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "locals-victoriametrics"
+          },
+          "expr": "sum by (version) (rate(monitoring_locals_http_requests_total{job=\"locals-pods\",namespace=\"locals\",handler=\"/api/v1/health/version\",method=\"GET\",version=~\"v1|v2\"}[1m]))",
+          "legendFormat": "{{version}}"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Доля v2 среди обработок backend, %",
+      "description": "Canary: около 10 → 50 → 100%. Окно 1 минута сглаживает переключения. При Shadow около 50% обработок приходится на v2, но все ответы клиенту остаются v1. Нет запросов — нет оценки.",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "locals-victoriametrics"
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 24,
+        "x": 0,
+        "y": 12
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "drawStyle": "line",
+            "lineWidth": 2,
+            "fillOpacity": 10,
+            "showPoints": "never"
+          },
+          "unit": "percent",
+          "min": 0,
+          "max": 100
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "tooltip": {
+          "mode": "single"
+        }
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "locals-victoriametrics"
+          },
+          "expr": "100 * (sum(rate(monitoring_locals_http_requests_total{job=\"locals-pods\",namespace=\"locals\",handler=\"/api/v1/health/version\",method=\"GET\",version=\"v2\"}[1m])) or vector(0)) / (sum(rate(monitoring_locals_http_requests_total{job=\"locals-pods\",namespace=\"locals\",handler=\"/api/v1/health/version\",method=\"GET\",version=~\"v1|v2\"}[1m])) > 0)",
+          "legendFormat": "v2 доля"
+        }
+      ]
+    }
+  ],
+  "timezone": "Asia/Yekaterinburg",
+  "tags": [
+    "Locals",
+    "deploy-strategies"
+  ]
+}

@@ -1,0 +1,2451 @@
+{
+  "apiVersion": "v1",
+  "items": [
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:25Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-8rvgm",
+        "namespace": "locals",
+        "resourceVersion": "161098",
+        "uid": "71f198de-f669-4a3e-a50e-aabc8665ab4d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:25Z",
+      "message": "Successfully assigned locals/app-7ddc466cf8-8rvgm to minikube",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:25Z",
+        "name": "app-7ddc466cf8-8rvgm.18ea67ec160e1fae",
+        "namespace": "locals",
+        "resourceVersion": "161106",
+        "uid": "3d9642ac-8cc1-4558-aa68-e9702743e07f"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:26Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-8rvgm",
+        "namespace": "locals",
+        "resourceVersion": "161103",
+        "uid": "71f198de-f669-4a3e-a50e-aabc8665ab4d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:26Z",
+      "message": "Container image \"locals-backend:v1\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:26Z",
+        "name": "app-7ddc466cf8-8rvgm.18ea67ec4d63b9fc",
+        "namespace": "locals",
+        "resourceVersion": "161110",
+        "uid": "31b0a826-79db-4f51-b493-b6de8920403d"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:26Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-8rvgm",
+        "namespace": "locals",
+        "resourceVersion": "161103",
+        "uid": "71f198de-f669-4a3e-a50e-aabc8665ab4d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:26Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:26Z",
+        "name": "app-7ddc466cf8-8rvgm.18ea67ec548eb54b",
+        "namespace": "locals",
+        "resourceVersion": "161112",
+        "uid": "5d18667c-3628-41b3-94ea-bab91c402e12"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:26Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-8rvgm",
+        "namespace": "locals",
+        "resourceVersion": "161103",
+        "uid": "71f198de-f669-4a3e-a50e-aabc8665ab4d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:26Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:26Z",
+        "name": "app-7ddc466cf8-8rvgm.18ea67ec60807574",
+        "namespace": "locals",
+        "resourceVersion": "161113",
+        "uid": "2f8bd4ea-9747-47a4-b704-0f81ce3c5008"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 2,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:27Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-8rvgm",
+        "namespace": "locals",
+        "resourceVersion": "161103",
+        "uid": "71f198de-f669-4a3e-a50e-aabc8665ab4d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:29Z",
+      "message": "Startup probe failed: Get \"http://10.244.0.208:8000/api/v1/health/live\": dial tcp 10.244.0.208:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:27Z",
+        "name": "app-7ddc466cf8-8rvgm.18ea67eca6948fd5",
+        "namespace": "locals",
+        "resourceVersion": "161128",
+        "uid": "6016aef4-1c66-489c-a496-2a73cba4c560"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-8rvgm",
+        "namespace": "locals",
+        "resourceVersion": "161103",
+        "uid": "71f198de-f669-4a3e-a50e-aabc8665ab4d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:11Z",
+      "message": "Stopping container backend",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:11Z",
+        "name": "app-7ddc466cf8-8rvgm.18ea689e6bd9a5a3",
+        "namespace": "locals",
+        "resourceVersion": "162388",
+        "uid": "c18d3d2f-266e-4da0-aaa5-89bba05cc054"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-8rvgm",
+        "namespace": "locals",
+        "resourceVersion": "161103",
+        "uid": "71f198de-f669-4a3e-a50e-aabc8665ab4d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:11Z",
+      "message": "Readiness probe failed: Get \"http://10.244.0.208:8000/api/v1/health/ready\": dial tcp 10.244.0.208:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:11Z",
+        "name": "app-7ddc466cf8-8rvgm.18ea689e9ffd8f05",
+        "namespace": "locals",
+        "resourceVersion": "162408",
+        "uid": "4f131661-c067-4780-84b6-be242baff41a"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:49Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-gjchj",
+        "namespace": "locals",
+        "resourceVersion": "162515",
+        "uid": "17141aa9-85f5-4f73-9267-7506d0971348"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:49Z",
+      "message": "Successfully assigned locals/app-7ddc466cf8-gjchj to minikube",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:49Z",
+        "name": "app-7ddc466cf8-gjchj.18ea68a777247b07",
+        "namespace": "locals",
+        "resourceVersion": "162522",
+        "uid": "4d8a8df8-53a0-43d1-9954-b1ae47b8877d"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:50Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-gjchj",
+        "namespace": "locals",
+        "resourceVersion": "162519",
+        "uid": "17141aa9-85f5-4f73-9267-7506d0971348"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:50Z",
+      "message": "Container image \"locals-backend:v1\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:50Z",
+        "name": "app-7ddc466cf8-gjchj.18ea68a79e676211",
+        "namespace": "locals",
+        "resourceVersion": "162526",
+        "uid": "caa4bdc7-9c4c-421f-9654-06a83d0489a8"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:50Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-gjchj",
+        "namespace": "locals",
+        "resourceVersion": "162519",
+        "uid": "17141aa9-85f5-4f73-9267-7506d0971348"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:50Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:50Z",
+        "name": "app-7ddc466cf8-gjchj.18ea68a7a525582f",
+        "namespace": "locals",
+        "resourceVersion": "162528",
+        "uid": "7c3a0d23-66f9-447f-8492-2a12d49f627f"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:50Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-gjchj",
+        "namespace": "locals",
+        "resourceVersion": "162519",
+        "uid": "17141aa9-85f5-4f73-9267-7506d0971348"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:50Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:50Z",
+        "name": "app-7ddc466cf8-gjchj.18ea68a7af14d399",
+        "namespace": "locals",
+        "resourceVersion": "162529",
+        "uid": "01ff8ba6-b4cd-46e8-b775-b98762879ab9"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 2,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:52Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-gjchj",
+        "namespace": "locals",
+        "resourceVersion": "162519",
+        "uid": "17141aa9-85f5-4f73-9267-7506d0971348"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:54Z",
+      "message": "Startup probe failed: Get \"http://10.244.0.214:8000/api/v1/health/live\": dial tcp 10.244.0.214:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:52Z",
+        "name": "app-7ddc466cf8-gjchj.18ea68a7f70ef9e2",
+        "namespace": "locals",
+        "resourceVersion": "162541",
+        "uid": "0b86b774-0bb7-4fd4-b945-1f634b8756ac"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-n26q4",
+        "namespace": "locals",
+        "resourceVersion": "162635",
+        "uid": "b587d6df-37f4-4b29-931a-d07f7f52a3e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:11Z",
+      "message": "Successfully assigned locals/app-7ddc466cf8-n26q4 to minikube",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:11Z",
+        "name": "app-7ddc466cf8-n26q4.18ea68ac66430caf",
+        "namespace": "locals",
+        "resourceVersion": "162643",
+        "uid": "1da88763-13b3-4f4f-af8e-ad10f5da6ed5"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:12Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-n26q4",
+        "namespace": "locals",
+        "resourceVersion": "162640",
+        "uid": "b587d6df-37f4-4b29-931a-d07f7f52a3e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:12Z",
+      "message": "Container image \"locals-backend:v1\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:12Z",
+        "name": "app-7ddc466cf8-n26q4.18ea68ac9c9f5251",
+        "namespace": "locals",
+        "resourceVersion": "162649",
+        "uid": "bf642f6a-3b26-40e7-8abc-16c249bf6458"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:12Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-n26q4",
+        "namespace": "locals",
+        "resourceVersion": "162640",
+        "uid": "b587d6df-37f4-4b29-931a-d07f7f52a3e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:12Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:12Z",
+        "name": "app-7ddc466cf8-n26q4.18ea68aca4f4b33b",
+        "namespace": "locals",
+        "resourceVersion": "162651",
+        "uid": "035a948b-82d2-4f7b-9fad-68bcb948e08f"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:12Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-n26q4",
+        "namespace": "locals",
+        "resourceVersion": "162640",
+        "uid": "b587d6df-37f4-4b29-931a-d07f7f52a3e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:12Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:12Z",
+        "name": "app-7ddc466cf8-n26q4.18ea68acb07de301",
+        "namespace": "locals",
+        "resourceVersion": "162652",
+        "uid": "11b8c3a7-8f4c-4f7e-8930-20ce082ff288"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 2,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:13Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-n26q4",
+        "namespace": "locals",
+        "resourceVersion": "162640",
+        "uid": "b587d6df-37f4-4b29-931a-d07f7f52a3e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:15Z",
+      "message": "Startup probe failed: Get \"http://10.244.0.216:8000/api/v1/health/live\": dial tcp 10.244.0.216:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:13Z",
+        "name": "app-7ddc466cf8-n26q4.18ea68acf21642bd",
+        "namespace": "locals",
+        "resourceVersion": "162676",
+        "uid": "b9836c85-0eb0-41a4-b007-8a033cadfa30"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:00Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-p4hnh",
+        "namespace": "locals",
+        "resourceVersion": "161021",
+        "uid": "7f032075-73a9-4b48-b11d-2b32e47f02ea"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:00Z",
+      "message": "Successfully assigned locals/app-7ddc466cf8-p4hnh to minikube",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:00Z",
+        "name": "app-7ddc466cf8-p4hnh.18ea67e641b77592",
+        "namespace": "locals",
+        "resourceVersion": "161028",
+        "uid": "5a5cd335-aeb3-40d8-b6cc-50a24bca23b8"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:01Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-p4hnh",
+        "namespace": "locals",
+        "resourceVersion": "161027",
+        "uid": "7f032075-73a9-4b48-b11d-2b32e47f02ea"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:01Z",
+      "message": "Container image \"locals-backend:v1\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:01Z",
+        "name": "app-7ddc466cf8-p4hnh.18ea67e6ac561e33",
+        "namespace": "locals",
+        "resourceVersion": "161033",
+        "uid": "775a36c9-723a-4eb5-99e3-309db45f10c0"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:02Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-p4hnh",
+        "namespace": "locals",
+        "resourceVersion": "161027",
+        "uid": "7f032075-73a9-4b48-b11d-2b32e47f02ea"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:02Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:02Z",
+        "name": "app-7ddc466cf8-p4hnh.18ea67e6b86b2300",
+        "namespace": "locals",
+        "resourceVersion": "161034",
+        "uid": "cb813bc1-a79b-43e0-b79d-463fdbf1998b"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:02Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-p4hnh",
+        "namespace": "locals",
+        "resourceVersion": "161027",
+        "uid": "7f032075-73a9-4b48-b11d-2b32e47f02ea"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:02Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:02Z",
+        "name": "app-7ddc466cf8-p4hnh.18ea67e6cd648cb6",
+        "namespace": "locals",
+        "resourceVersion": "161036",
+        "uid": "98bb8cd6-d9f3-4910-887d-219d826fbad7"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 4,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:02Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-p4hnh",
+        "namespace": "locals",
+        "resourceVersion": "161027",
+        "uid": "7f032075-73a9-4b48-b11d-2b32e47f02ea"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:08Z",
+      "message": "Startup probe failed: Get \"http://10.244.0.207:8000/api/v1/health/live\": dial tcp 10.244.0.207:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:02Z",
+        "name": "app-7ddc466cf8-p4hnh.18ea67e6d365ffb7",
+        "namespace": "locals",
+        "resourceVersion": "161055",
+        "uid": "3e431f55-a767-4371-9f6a-b03ec7f23ae8"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:33Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-p4hnh",
+        "namespace": "locals",
+        "resourceVersion": "161027",
+        "uid": "7f032075-73a9-4b48-b11d-2b32e47f02ea"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:33Z",
+      "message": "Stopping container backend",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:33Z",
+        "name": "app-7ddc466cf8-p4hnh.18ea68a38927db70",
+        "namespace": "locals",
+        "resourceVersion": "162472",
+        "uid": "151f1726-132b-4acf-96d1-e71a1a737c36"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:35Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-7ddc466cf8-p4hnh",
+        "namespace": "locals",
+        "resourceVersion": "161027",
+        "uid": "7f032075-73a9-4b48-b11d-2b32e47f02ea"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:35Z",
+      "message": "Readiness probe failed: Get \"http://10.244.0.207:8000/api/v1/health/ready\": dial tcp 10.244.0.207:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:35Z",
+        "name": "app-7ddc466cf8-p4hnh.18ea68a3ff4b4955",
+        "namespace": "locals",
+        "resourceVersion": "162479",
+        "uid": "a24dda36-4dac-427f-8e70-f6004ca232c6"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:33:59Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-7ddc466cf8",
+        "namespace": "locals",
+        "resourceVersion": "161018",
+        "uid": "dcde3e31-ff96-474d-bae7-93d52a7e0b63"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:33:59Z",
+      "message": "Created pod: app-7ddc466cf8-p4hnh",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:33:59Z",
+        "name": "app-7ddc466cf8.18ea67e638c323f6",
+        "namespace": "locals",
+        "resourceVersion": "161023",
+        "uid": "c6d7ab53-43ae-455a-86fd-a2a4604ff184"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:25Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-7ddc466cf8",
+        "namespace": "locals",
+        "resourceVersion": "161090",
+        "uid": "dcde3e31-ff96-474d-bae7-93d52a7e0b63"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:25Z",
+      "message": "Created pod: app-7ddc466cf8-8rvgm",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:25Z",
+        "name": "app-7ddc466cf8.18ea67ec13bdae40",
+        "namespace": "locals",
+        "resourceVersion": "161101",
+        "uid": "2ca7b988-8eb6-40b1-8c91-f30c6ca7a432"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:11Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-7ddc466cf8",
+        "namespace": "locals",
+        "resourceVersion": "162382",
+        "uid": "dcde3e31-ff96-474d-bae7-93d52a7e0b63"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:11Z",
+      "message": "Deleted pod: app-7ddc466cf8-8rvgm",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:11Z",
+        "name": "app-7ddc466cf8.18ea689e6b956808",
+        "namespace": "locals",
+        "resourceVersion": "162387",
+        "uid": "46ec1596-3be5-4633-b427-a42721184ece"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:33Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-7ddc466cf8",
+        "namespace": "locals",
+        "resourceVersion": "162462",
+        "uid": "dcde3e31-ff96-474d-bae7-93d52a7e0b63"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:33Z",
+      "message": "Deleted pod: app-7ddc466cf8-p4hnh",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:33Z",
+        "name": "app-7ddc466cf8.18ea68a3892cee82",
+        "namespace": "locals",
+        "resourceVersion": "162471",
+        "uid": "1c7c0276-f5de-4640-8209-00b2db8fa938"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:49Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-7ddc466cf8",
+        "namespace": "locals",
+        "resourceVersion": "162514",
+        "uid": "dcde3e31-ff96-474d-bae7-93d52a7e0b63"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:49Z",
+      "message": "Created pod: app-7ddc466cf8-gjchj",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:49Z",
+        "name": "app-7ddc466cf8.18ea68a775f1d6bf",
+        "namespace": "locals",
+        "resourceVersion": "162518",
+        "uid": "8e06d96d-3aab-40b0-b9a2-cfecb8a6bb88"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:11Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-7ddc466cf8",
+        "namespace": "locals",
+        "resourceVersion": "162629",
+        "uid": "dcde3e31-ff96-474d-bae7-93d52a7e0b63"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:11Z",
+      "message": "Created pod: app-7ddc466cf8-n26q4",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:11Z",
+        "name": "app-7ddc466cf8.18ea68ac64bbc610",
+        "namespace": "locals",
+        "resourceVersion": "162639",
+        "uid": "44e479da-fa12-4e96-be32-30037412a1ef"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:47Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-bd68546bf-fsj5h",
+        "namespace": "locals",
+        "resourceVersion": "124983",
+        "uid": "d29f8cf2-3ec1-4ad4-bcb3-13ea1701bd3b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:47Z",
+      "message": "Stopping container backend",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:47Z",
+        "name": "app-bd68546bf-fsj5h.18ea67f130905397",
+        "namespace": "locals",
+        "resourceVersion": "161170",
+        "uid": "79e590f6-2da7-46c2-b1c2-266773ac1957"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:47Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-bd68546bf-fsj5h",
+        "namespace": "locals",
+        "resourceVersion": "124983",
+        "uid": "d29f8cf2-3ec1-4ad4-bcb3-13ea1701bd3b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:47Z",
+      "message": "Readiness probe failed: Get \"http://10.244.0.195:8000/api/v1/health/ready\": dial tcp 10.244.0.195:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:47Z",
+        "name": "app-bd68546bf-fsj5h.18ea67f15ce53195",
+        "namespace": "locals",
+        "resourceVersion": "161176",
+        "uid": "fef26d1d-259e-4e9d-8b03-75246a96de6d"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:25Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-bd68546bf-rrl9g",
+        "namespace": "locals",
+        "resourceVersion": "125039",
+        "uid": "2855a2e2-f322-4eab-8e6c-aa94488cb261"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:25Z",
+      "message": "Stopping container backend",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:25Z",
+        "name": "app-bd68546bf-rrl9g.18ea67ec11f9e3a8",
+        "namespace": "locals",
+        "resourceVersion": "161096",
+        "uid": "73ce8c85-1c57-496f-95c4-f47accf6d985"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:27Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-bd68546bf-rrl9g",
+        "namespace": "locals",
+        "resourceVersion": "125039",
+        "uid": "2855a2e2-f322-4eab-8e6c-aa94488cb261"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:27Z",
+      "message": "Readiness probe failed: Get \"http://10.244.0.196:8000/api/v1/health/ready\": dial tcp 10.244.0.196:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:27Z",
+        "name": "app-bd68546bf-rrl9g.18ea67ecb4692482",
+        "namespace": "locals",
+        "resourceVersion": "161119",
+        "uid": "b45f3784-ddff-460e-96ac-94fa3b447231"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:25Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-bd68546bf",
+        "namespace": "locals",
+        "resourceVersion": "161086",
+        "uid": "40d39c9a-e4b6-41ad-ada5-bb35cdb76823"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:25Z",
+      "message": "Deleted pod: app-bd68546bf-rrl9g",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:25Z",
+        "name": "app-bd68546bf.18ea67ec11ab514f",
+        "namespace": "locals",
+        "resourceVersion": "161092",
+        "uid": "d6b0e120-5ebf-4f91-8920-f5d68801ee82"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:47Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-bd68546bf",
+        "namespace": "locals",
+        "resourceVersion": "161163",
+        "uid": "40d39c9a-e4b6-41ad-ada5-bb35cdb76823"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:47Z",
+      "message": "Deleted pod: app-bd68546bf-fsj5h",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:47Z",
+        "name": "app-bd68546bf.18ea67f1307b640c",
+        "namespace": "locals",
+        "resourceVersion": "161167",
+        "uid": "e856f306-5bb5-4d52-a056-dfe7e41d93b4"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:47Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-54nkk",
+        "namespace": "locals",
+        "resourceVersion": "162313",
+        "uid": "dee41c5f-0a0e-4182-9d10-47e77d52b11d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:47Z",
+      "message": "Successfully assigned locals/app-d8876fcd4-54nkk to minikube",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:47Z",
+        "name": "app-d8876fcd4-54nkk.18ea6898ee061b49",
+        "namespace": "locals",
+        "resourceVersion": "162319",
+        "uid": "495d9740-0973-45b6-8b28-089b4614ce8a"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:48Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-54nkk",
+        "namespace": "locals",
+        "resourceVersion": "162317",
+        "uid": "dee41c5f-0a0e-4182-9d10-47e77d52b11d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:48Z",
+      "message": "Container image \"locals-backend:v2\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:48Z",
+        "name": "app-d8876fcd4-54nkk.18ea6899356ebaba",
+        "namespace": "locals",
+        "resourceVersion": "162326",
+        "uid": "41268136-2ae2-4957-a507-15fa71361f12"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:48Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-54nkk",
+        "namespace": "locals",
+        "resourceVersion": "162317",
+        "uid": "dee41c5f-0a0e-4182-9d10-47e77d52b11d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:48Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:48Z",
+        "name": "app-d8876fcd4-54nkk.18ea68993ec11eff",
+        "namespace": "locals",
+        "resourceVersion": "162328",
+        "uid": "d32838db-0ad0-4702-98c8-3f6c5b10bf89"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:49Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-54nkk",
+        "namespace": "locals",
+        "resourceVersion": "162317",
+        "uid": "dee41c5f-0a0e-4182-9d10-47e77d52b11d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:49Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:49Z",
+        "name": "app-d8876fcd4-54nkk.18ea6899543753ad",
+        "namespace": "locals",
+        "resourceVersion": "162329",
+        "uid": "86f1bec7-b336-4620-8498-46a2a1e0f15f"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 3,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:49Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-54nkk",
+        "namespace": "locals",
+        "resourceVersion": "162317",
+        "uid": "dee41c5f-0a0e-4182-9d10-47e77d52b11d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:53Z",
+      "message": "Startup probe failed: Get \"http://10.244.0.212:8000/api/v1/health/live\": dial tcp 10.244.0.212:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:49Z",
+        "name": "app-d8876fcd4-54nkk.18ea689979ff588c",
+        "namespace": "locals",
+        "resourceVersion": "162344",
+        "uid": "d705d8f4-1a94-4ae2-b600-58d8a69d5b06"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:32Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-54nkk",
+        "namespace": "locals",
+        "resourceVersion": "162317",
+        "uid": "dee41c5f-0a0e-4182-9d10-47e77d52b11d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:32Z",
+      "message": "Stopping container backend",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:32Z",
+        "name": "app-d8876fcd4-54nkk.18ea68b14617a4f5",
+        "namespace": "locals",
+        "resourceVersion": "162722",
+        "uid": "306834d3-8c3b-4f79-84a2-4bfe087dc33c"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-mtdq5",
+        "namespace": "locals",
+        "resourceVersion": "162396",
+        "uid": "ba10c0b3-4b69-43ce-bdba-554b21bb8d7b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:11Z",
+      "message": "Successfully assigned locals/app-d8876fcd4-mtdq5 to minikube",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:11Z",
+        "name": "app-d8876fcd4-mtdq5.18ea689e749f4e3c",
+        "namespace": "locals",
+        "resourceVersion": "162403",
+        "uid": "730d2d0a-d8d3-4203-a64a-48797a76edf0"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:12Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-mtdq5",
+        "namespace": "locals",
+        "resourceVersion": "162400",
+        "uid": "ba10c0b3-4b69-43ce-bdba-554b21bb8d7b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:12Z",
+      "message": "Container image \"locals-backend:v2\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:12Z",
+        "name": "app-d8876fcd4-mtdq5.18ea689ead1d4d40",
+        "namespace": "locals",
+        "resourceVersion": "162409",
+        "uid": "06cb14f6-699b-4450-9484-7893880fa591"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:12Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-mtdq5",
+        "namespace": "locals",
+        "resourceVersion": "162400",
+        "uid": "ba10c0b3-4b69-43ce-bdba-554b21bb8d7b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:12Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:12Z",
+        "name": "app-d8876fcd4-mtdq5.18ea689eb53e75cd",
+        "namespace": "locals",
+        "resourceVersion": "162411",
+        "uid": "dd7053c1-66bc-4b7b-98f1-b72d792aa83c"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:12Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-mtdq5",
+        "namespace": "locals",
+        "resourceVersion": "162400",
+        "uid": "ba10c0b3-4b69-43ce-bdba-554b21bb8d7b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:12Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:12Z",
+        "name": "app-d8876fcd4-mtdq5.18ea689ec0e0b226",
+        "namespace": "locals",
+        "resourceVersion": "162412",
+        "uid": "43af7989-6859-4628-b15e-79a6f8bfb0b9"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 2,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:13Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-mtdq5",
+        "namespace": "locals",
+        "resourceVersion": "162400",
+        "uid": "ba10c0b3-4b69-43ce-bdba-554b21bb8d7b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:15Z",
+      "message": "Startup probe failed: Get \"http://10.244.0.213:8000/api/v1/health/live\": dial tcp 10.244.0.213:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:13Z",
+        "name": "app-d8876fcd4-mtdq5.18ea689f0210ede1",
+        "namespace": "locals",
+        "resourceVersion": "162429",
+        "uid": "0f13031e-bdc7-4b49-b0bd-5b5ebd550ff8"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-mtdq5",
+        "namespace": "locals",
+        "resourceVersion": "162400",
+        "uid": "ba10c0b3-4b69-43ce-bdba-554b21bb8d7b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:11Z",
+      "message": "Stopping container backend",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:11Z",
+        "name": "app-d8876fcd4-mtdq5.18ea68ac6204a4c8",
+        "namespace": "locals",
+        "resourceVersion": "162630",
+        "uid": "e12409b7-594f-43f4-bd85-9916e3130a46"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:17Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-d8876fcd4-mtdq5",
+        "namespace": "locals",
+        "resourceVersion": "162400",
+        "uid": "ba10c0b3-4b69-43ce-bdba-554b21bb8d7b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:17Z",
+      "message": "Readiness probe failed: Get \"http://10.244.0.213:8000/api/v1/health/ready\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:17Z",
+        "name": "app-d8876fcd4-mtdq5.18ea68ade7c355fe",
+        "namespace": "locals",
+        "resourceVersion": "162681",
+        "uid": "0c0ea45f-8b16-4f41-9d3e-c517456dfc8d"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:47Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-d8876fcd4",
+        "namespace": "locals",
+        "resourceVersion": "162310",
+        "uid": "c055cc58-a8bc-4d0d-90c4-3e39fdb471d3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:47Z",
+      "message": "Created pod: app-d8876fcd4-54nkk",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:47Z",
+        "name": "app-d8876fcd4.18ea6898eccd28fa",
+        "namespace": "locals",
+        "resourceVersion": "162314",
+        "uid": "a5d71ef2-c65a-4cf4-954a-b7cc9ec2c316"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:11Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-d8876fcd4",
+        "namespace": "locals",
+        "resourceVersion": "162386",
+        "uid": "c055cc58-a8bc-4d0d-90c4-3e39fdb471d3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:11Z",
+      "message": "Created pod: app-d8876fcd4-mtdq5",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:11Z",
+        "name": "app-d8876fcd4.18ea689e70d81fc4",
+        "namespace": "locals",
+        "resourceVersion": "162398",
+        "uid": "1160894d-611b-4743-ac1f-e0aeb9e3093c"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:11Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-d8876fcd4",
+        "namespace": "locals",
+        "resourceVersion": "162625",
+        "uid": "c055cc58-a8bc-4d0d-90c4-3e39fdb471d3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:11Z",
+      "message": "Deleted pod: app-d8876fcd4-mtdq5",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:11Z",
+        "name": "app-d8876fcd4.18ea68ac61e24308",
+        "namespace": "locals",
+        "resourceVersion": "162631",
+        "uid": "4895629c-36f7-44e7-9168-3fc3dff445fb"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:32Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-d8876fcd4",
+        "namespace": "locals",
+        "resourceVersion": "162714",
+        "uid": "c055cc58-a8bc-4d0d-90c4-3e39fdb471d3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:32Z",
+      "message": "Deleted pod: app-d8876fcd4-54nkk",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:32Z",
+        "name": "app-d8876fcd4.18ea68b145fe7757",
+        "namespace": "locals",
+        "resourceVersion": "162720",
+        "uid": "5ec38e9a-995c-4db8-aec9-b3967ee8521e"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "app-v2-68bd698d66-46zsq",
+        "namespace": "locals",
+        "resourceVersion": "162159",
+        "uid": "47a32ee5-d40f-47e4-a079-fe30bda44588"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:09Z",
+      "message": "Successfully assigned locals/app-v2-68bd698d66-46zsq to minikube",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:09Z",
+        "name": "app-v2-68bd698d66-46zsq.18ea689004742c6b",
+        "namespace": "locals",
+        "resourceVersion": "162166",
+        "uid": "9664c89b-fb0a-4d26-9d96-6a4efa66054c"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-v2-68bd698d66-46zsq",
+        "namespace": "locals",
+        "resourceVersion": "162162",
+        "uid": "47a32ee5-d40f-47e4-a079-fe30bda44588"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:10Z",
+      "message": "Container image \"locals-backend:v2\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:10Z",
+        "name": "app-v2-68bd698d66-46zsq.18ea689046551a7b",
+        "namespace": "locals",
+        "resourceVersion": "162176",
+        "uid": "e7cd0b60-471f-4ae8-9514-86334c204902"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-v2-68bd698d66-46zsq",
+        "namespace": "locals",
+        "resourceVersion": "162162",
+        "uid": "47a32ee5-d40f-47e4-a079-fe30bda44588"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:10Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:10Z",
+        "name": "app-v2-68bd698d66-46zsq.18ea689052234d55",
+        "namespace": "locals",
+        "resourceVersion": "162179",
+        "uid": "66d77d47-6b78-461c-ae47-8ad983e94ccb"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-v2-68bd698d66-46zsq",
+        "namespace": "locals",
+        "resourceVersion": "162162",
+        "uid": "47a32ee5-d40f-47e4-a079-fe30bda44588"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:10Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:10Z",
+        "name": "app-v2-68bd698d66-46zsq.18ea68905e90b56a",
+        "namespace": "locals",
+        "resourceVersion": "162181",
+        "uid": "3ea1f329-2cb8-4415-9b6a-1960f9e8c564"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 3,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-v2-68bd698d66-46zsq",
+        "namespace": "locals",
+        "resourceVersion": "162162",
+        "uid": "47a32ee5-d40f-47e4-a079-fe30bda44588"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:15Z",
+      "message": "Startup probe failed: Get \"http://10.244.0.209:8000/api/v1/health/live\": dial tcp 10.244.0.209:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:11Z",
+        "name": "app-v2-68bd698d66-46zsq.18ea689090c304b1",
+        "namespace": "locals",
+        "resourceVersion": "162200",
+        "uid": "abf1fa94-23bb-4c2b-9f60-010fbe5b93d4"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "app-v2-68bd698d66-55vgc",
+        "namespace": "locals",
+        "resourceVersion": "162158",
+        "uid": "3e67918f-23a8-400b-b485-c9ae2452d431"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:09Z",
+      "message": "Successfully assigned locals/app-v2-68bd698d66-55vgc to minikube",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:09Z",
+        "name": "app-v2-68bd698d66-55vgc.18ea689004bc3abd",
+        "namespace": "locals",
+        "resourceVersion": "162167",
+        "uid": "f124e934-0602-4f86-89da-08cc055a0c3f"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-v2-68bd698d66-55vgc",
+        "namespace": "locals",
+        "resourceVersion": "162163",
+        "uid": "3e67918f-23a8-400b-b485-c9ae2452d431"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:10Z",
+      "message": "Container image \"locals-backend:v2\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:10Z",
+        "name": "app-v2-68bd698d66-55vgc.18ea6890465507e1",
+        "namespace": "locals",
+        "resourceVersion": "162175",
+        "uid": "078871c5-36b0-4f9f-bd38-f2e69df79bd1"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-v2-68bd698d66-55vgc",
+        "namespace": "locals",
+        "resourceVersion": "162163",
+        "uid": "3e67918f-23a8-400b-b485-c9ae2452d431"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:10Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:10Z",
+        "name": "app-v2-68bd698d66-55vgc.18ea689051442128",
+        "namespace": "locals",
+        "resourceVersion": "162178",
+        "uid": "4344060b-f5af-4644-aba0-1ffbe0460223"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-v2-68bd698d66-55vgc",
+        "namespace": "locals",
+        "resourceVersion": "162163",
+        "uid": "3e67918f-23a8-400b-b485-c9ae2452d431"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:10Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:10Z",
+        "name": "app-v2-68bd698d66-55vgc.18ea68905e180094",
+        "namespace": "locals",
+        "resourceVersion": "162180",
+        "uid": "984fdca4-73cc-40c1-9a5b-dc8e891b2bf4"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 3,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{backend}",
+        "kind": "Pod",
+        "name": "app-v2-68bd698d66-55vgc",
+        "namespace": "locals",
+        "resourceVersion": "162163",
+        "uid": "3e67918f-23a8-400b-b485-c9ae2452d431"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:15Z",
+      "message": "Startup probe failed: Get \"http://10.244.0.210:8000/api/v1/health/live\": dial tcp 10.244.0.210:8000: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:11Z",
+        "name": "app-v2-68bd698d66-55vgc.18ea689091b83a81",
+        "namespace": "locals",
+        "resourceVersion": "162201",
+        "uid": "430d3f8e-6954-42c9-b6fe-6a40dc89a72e"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "minikube",
+      "source": {
+        "component": "kubelet",
+        "host": "minikube"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:09Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-v2-68bd698d66",
+        "namespace": "locals",
+        "resourceVersion": "162155",
+        "uid": "ffd842a1-3063-41fd-afc2-53e4ffb09a62"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:09Z",
+      "message": "Created pod: app-v2-68bd698d66-55vgc",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:09Z",
+        "name": "app-v2-68bd698d66.18ea6890024a3ec3",
+        "namespace": "locals",
+        "resourceVersion": "162160",
+        "uid": "8688d2ad-bce1-41ba-bc0c-d9ad0f5e0367"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:09Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "app-v2-68bd698d66",
+        "namespace": "locals",
+        "resourceVersion": "162155",
+        "uid": "ffd842a1-3063-41fd-afc2-53e4ffb09a62"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:09Z",
+      "message": "Created pod: app-v2-68bd698d66-46zsq",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:09Z",
+        "name": "app-v2-68bd698d66.18ea68900391c80e",
+        "namespace": "locals",
+        "resourceVersion": "162165",
+        "uid": "72a7f2b6-1b4b-4733-a98d-99123859727b"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:09Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app-v2",
+        "namespace": "locals",
+        "resourceVersion": "162154",
+        "uid": "4730fc56-5afd-4d52-b829-e669a44f6e9a"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:09Z",
+      "message": "Scaled up replica set app-v2-68bd698d66 from 0 to 2",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:09Z",
+        "name": "app-v2.18ea68900053ca2d",
+        "namespace": "locals",
+        "resourceVersion": "162157",
+        "uid": "59c7834e-9c9a-4cf0-9dbc-dd8805239eee"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 2,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:33:59Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app",
+        "namespace": "locals",
+        "resourceVersion": "161017",
+        "uid": "050e6a46-36ec-4247-900d-c9a2bf9b039c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:49Z",
+      "message": "Scaled up replica set app-7ddc466cf8 from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:33:59Z",
+        "name": "app.18ea67e6351e710b",
+        "namespace": "locals",
+        "resourceVersion": "162517",
+        "uid": "e1bccecb-e12e-45ca-92c8-93c5da4434ff"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:25Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app",
+        "namespace": "locals",
+        "resourceVersion": "161063",
+        "uid": "050e6a46-36ec-4247-900d-c9a2bf9b039c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:25Z",
+      "message": "Scaled down replica set app-bd68546bf from 2 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:25Z",
+        "name": "app.18ea67ec10349142",
+        "namespace": "locals",
+        "resourceVersion": "161087",
+        "uid": "556a5cc9-aad2-494f-866d-d9534bff7a59"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 2,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:25Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app",
+        "namespace": "locals",
+        "resourceVersion": "161063",
+        "uid": "050e6a46-36ec-4247-900d-c9a2bf9b039c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:11Z",
+      "message": "Scaled up replica set app-7ddc466cf8 from 1 to 2",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:25Z",
+        "name": "app.18ea67ec12462322",
+        "namespace": "locals",
+        "resourceVersion": "162637",
+        "uid": "da99c3d6-4648-4cce-8758-d80b3c67bcee"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:34:47Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app",
+        "namespace": "locals",
+        "resourceVersion": "161139",
+        "uid": "050e6a46-36ec-4247-900d-c9a2bf9b039c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:34:47Z",
+      "message": "Scaled down replica set app-bd68546bf from 1 to 0",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:34:47Z",
+        "name": "app.18ea67f12ecc449d",
+        "namespace": "locals",
+        "resourceVersion": "161164",
+        "uid": "ce553212-fdfc-4a0e-aede-fdf6dd112bc1"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:46:47Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app",
+        "namespace": "locals",
+        "resourceVersion": "162309",
+        "uid": "050e6a46-36ec-4247-900d-c9a2bf9b039c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:46:47Z",
+      "message": "Scaled up replica set app-d8876fcd4 from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:46:47Z",
+        "name": "app.18ea6898eb6277da",
+        "namespace": "locals",
+        "resourceVersion": "162311",
+        "uid": "98ee51b6-fa13-47ae-a9e8-8ffb88db4412"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:11Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app",
+        "namespace": "locals",
+        "resourceVersion": "162353",
+        "uid": "050e6a46-36ec-4247-900d-c9a2bf9b039c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:11Z",
+      "message": "Scaled down replica set app-7ddc466cf8 from 2 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:11Z",
+        "name": "app.18ea689e69611336",
+        "namespace": "locals",
+        "resourceVersion": "162384",
+        "uid": "54d53f35-3c59-4044-bdc0-b19b945fcf63"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:11Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app",
+        "namespace": "locals",
+        "resourceVersion": "162353",
+        "uid": "050e6a46-36ec-4247-900d-c9a2bf9b039c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:11Z",
+      "message": "Scaled up replica set app-d8876fcd4 from 1 to 2",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:11Z",
+        "name": "app.18ea689e6d04c01b",
+        "namespace": "locals",
+        "resourceVersion": "162394",
+        "uid": "8b24ecdd-e0e4-4336-86e8-a3c0435f4284"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:47:33Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app",
+        "namespace": "locals",
+        "resourceVersion": "162441",
+        "uid": "050e6a46-36ec-4247-900d-c9a2bf9b039c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:47:33Z",
+      "message": "Scaled down replica set app-7ddc466cf8 from 1 to 0",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:47:33Z",
+        "name": "app.18ea68a3883ca384",
+        "namespace": "locals",
+        "resourceVersion": "162464",
+        "uid": "c388d4b9-c371-47b0-8b87-4deff9af76fd"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:11Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app",
+        "namespace": "locals",
+        "resourceVersion": "162551",
+        "uid": "050e6a46-36ec-4247-900d-c9a2bf9b039c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:11Z",
+      "message": "Scaled down replica set app-d8876fcd4 from 2 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:11Z",
+        "name": "app.18ea68ac609842c4",
+        "namespace": "locals",
+        "resourceVersion": "162627",
+        "uid": "9edcf08f-e83f-418f-895f-c0edc7d8d330"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-11-22T15:48:32Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "app",
+        "namespace": "locals",
+        "resourceVersion": "162691",
+        "uid": "050e6a46-36ec-4247-900d-c9a2bf9b039c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-11-22T15:48:32Z",
+      "message": "Scaled down replica set app-d8876fcd4 from 1 to 0",
+      "metadata": {
+        "creationTimestamp": "2026-11-22T15:48:32Z",
+        "name": "app.18ea68b1451024e4",
+        "namespace": "locals",
+        "resourceVersion": "162715",
+        "uid": "f5652b36-aa79-4d17-8485-9aa769face0f"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    }
+  ],
+  "kind": "List",
+  "metadata": {
+    "resourceVersion": ""
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "apiVersion": "gateway.networking.k8s.io/v1",
+  "kind": "HTTPRoute",
+  "metadata": {
+    "annotations": {
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"gateway.networking.k8s.io/v1\",\"kind\":\"HTTPRoute\",\"metadata\":{\"annotations\":{},\"name\":\"locals-route\",\"namespace\":\"locals\"},\"spec\":{\"parentRefs\":[{\"name\":\"locals-gateway\",\"sectionName\":\"http\"}],\"rules\":[{\"backendRefs\":[{\"name\":\"app-v1\",\"port\":8000}]}]}}\n"
+    },
+    "creationTimestamp": "2026-11-22T14:43:45Z",
+    "generation": 2,
+    "name": "locals-route",
+    "namespace": "locals",
+    "resourceVersion": "162756",
+    "uid": "413437e4-6aba-4e4c-9c31-353596a9495e"
+  },
+  "spec": {
+    "parentRefs": [
+      {
+        "group": "gateway.networking.k8s.io",
+        "kind": "Gateway",
+        "name": "locals-gateway",
+        "sectionName": "http"
+      }
+    ],
+    "rules": [
+      {
+        "backendRefs": [
+          {
+            "group": "",
+            "kind": "Service",
+            "name": "app-v1",
+            "port": 8000,
+            "weight": 1
+          }
+        ],
+        "matches": [
+          {
+            "path": {
+              "type": "PathPrefix",
+              "value": "/"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "status": {
+    "parents": [
+      {
+        "conditions": [
+          {
+            "lastTransitionTime": "2026-11-22T15:48:49Z",
+            "message": "Route is accepted",
+            "observedGeneration": 2,
+            "reason": "Accepted",
+            "status": "True",
+            "type": "Accepted"
+          },
+          {
+            "lastTransitionTime": "2026-11-22T15:48:49Z",
+            "message": "Resolved all the Object references for the Route",
+            "observedGeneration": 2,
+            "reason": "ResolvedRefs",
+            "status": "True",
+            "type": "ResolvedRefs"
+          }
+        ],
+        "controllerName": "gateway.envoyproxy.io/gatewayclass-controller",
+        "parentRef": {
+          "group": "gateway.networking.k8s.io",
+          "kind": "Gateway",
+          "name": "locals-gateway",
+          "sectionName": "http"
+        }
+      }
+    ]
+  }
+}

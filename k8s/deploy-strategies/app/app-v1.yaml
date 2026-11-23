@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-v1
+  namespace: locals
+spec:
+  selector:
+    app: app
+    version: v1
+  ports:
+  - name: http
+    port: 8000
+    targetPort: http

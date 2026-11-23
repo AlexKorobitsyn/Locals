@@ -10,11 +10,17 @@ kind: Deployment
 metadata: {name: app, namespace: locals}
 spec:
   replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  minReadySeconds: 15
   selector:
     matchLabels: {app: app}
   template:
     metadata:
-      labels: {app: app}
+      labels: {app: app, version: v1}
       annotations:
         prometheus.io/scrape: "true"
         prometheus.io/port: "8000"

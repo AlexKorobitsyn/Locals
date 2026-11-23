@@ -1,0 +1,32 @@
+dashboardProviders:
+  dashboardproviders.yaml:
+    apiVersion: 1
+    providers:
+    - disableDeletion: true
+      editable: false
+      folder: Locals
+      name: locals
+      options:
+        path: /var/lib/grafana/dashboards/locals
+      orgId: 1
+      type: file
+    - disableDeletion: true
+      editable: false
+      folder: Locals
+      name: slo
+      options:
+        path: /var/lib/grafana/dashboards/slo
+      orgId: 1
+      type: file
+    - name: deploy-strategies
+      orgId: 1
+      folder: Locals
+      type: file
+      disableDeletion: true
+      editable: false
+      options:
+        path: /var/lib/grafana/dashboards/deploy-strategies
+dashboardsConfigMaps:
+  locals: locals-logs-dashboard
+  slo: locals-slo-dashboard
+  deploy-strategies: locals-deploy-strategies-dashboard

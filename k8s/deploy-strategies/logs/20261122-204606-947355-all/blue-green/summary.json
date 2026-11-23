@@ -1,0 +1,77 @@
+{
+  "strategy": "blue-green",
+  "started": "2026-11-22T15:48:36.888991+00:00",
+  "finished": "2026-11-22T15:49:36.225966+00:00",
+  "checks": {
+    "no_http_errors": true,
+    "baseline_v1": true,
+    "blue_v1": true,
+    "green_v2": true,
+    "rollback_v1": true
+  },
+  "phases": {
+    "baseline": {
+      "requests": 302,
+      "versions": {
+        "v1": 302
+      },
+      "groups": {
+        "default": {
+          "v1": 302
+        }
+      },
+      "errors": 0
+    },
+    "switching": {
+      "requests": 200,
+      "versions": {
+        "v1": 132,
+        "v2": 68
+      },
+      "groups": {
+        "default": {
+          "v1": 132,
+          "v2": 68
+        }
+      },
+      "errors": 0
+    },
+    "blue-v1": {
+      "requests": 304,
+      "versions": {
+        "v1": 304
+      },
+      "groups": {
+        "default": {
+          "v1": 304
+        }
+      },
+      "errors": 0
+    },
+    "green-v2": {
+      "requests": 303,
+      "versions": {
+        "v2": 303
+      },
+      "groups": {
+        "default": {
+          "v2": 303
+        }
+      },
+      "errors": 0
+    },
+    "rollback-v1": {
+      "requests": 304,
+      "versions": {
+        "v1": 304
+      },
+      "groups": {
+        "default": {
+          "v1": 304
+        }
+      },
+      "errors": 0
+    }
+  },
+  "verified": true
+}

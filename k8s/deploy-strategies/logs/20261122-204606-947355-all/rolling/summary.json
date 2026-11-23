@@ -1,0 +1,52 @@
+{
+  "strategy": "rolling",
+  "started": "2026-11-22T15:46:34.457607+00:00",
+  "finished": "2026-11-22T15:48:32.337652+00:00",
+  "checks": {
+    "no_http_errors": true,
+    "baseline_v1": true,
+    "overlap_v1_v2": true,
+    "completed_v2": true
+  },
+  "phases": {
+    "baseline": {
+      "requests": 307,
+      "versions": {
+        "v1": 307
+      },
+      "groups": {
+        "default": {
+          "v1": 307
+        }
+      },
+      "errors": 0
+    },
+    "rollout": {
+      "requests": 1159,
+      "versions": {
+        "v1": 679,
+        "v2": 480
+      },
+      "groups": {
+        "default": {
+          "v1": 679,
+          "v2": 480
+        }
+      },
+      "errors": 0
+    },
+    "v2": {
+      "requests": 303,
+      "versions": {
+        "v2": 303
+      },
+      "groups": {
+        "default": {
+          "v2": 303
+        }
+      },
+      "errors": 0
+    }
+  },
+  "verified": true
+}

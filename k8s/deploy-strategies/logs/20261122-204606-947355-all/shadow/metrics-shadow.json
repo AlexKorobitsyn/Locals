@@ -1,0 +1,30 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "version": "v1"
+        },
+        "value": [
+          1795362705,
+          "10.616666666666667"
+        ]
+      },
+      {
+        "metric": {
+          "version": "v2"
+        },
+        "value": [
+          1795362705,
+          "10.970644816285883"
+        ]
+      }
+    ]
+  },
+  "stats": {
+    "seriesFetched": "8",
+    "executionTimeMsec": 2
+  }
+}

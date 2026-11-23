@@ -1,0 +1,4 @@
+{"timestamp": "2026-11-22T15:48:36.893882+00:00", "phase": "baseline"}
+{"timestamp": "2026-11-22T15:48:51.571060+00:00", "phase": "blue-v1"}
+{"timestamp": "2026-11-22T15:49:06.458066+00:00", "phase": "green-v2"}
+{"timestamp": "2026-11-22T15:49:21.172788+00:00", "phase": "rollback-v1"}

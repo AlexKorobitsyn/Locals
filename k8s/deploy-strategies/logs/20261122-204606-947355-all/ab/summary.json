@@ -1,0 +1,62 @@
+{
+  "strategy": "ab",
+  "started": "2026-11-22T15:50:43.416441+00:00",
+  "finished": "2026-11-22T15:51:13.423994+00:00",
+  "checks": {
+    "no_http_errors": true,
+    "baseline_v1": true,
+    "default_v1": true,
+    "beta_v2": true
+  },
+  "phases": {
+    "baseline": {
+      "requests": 302,
+      "versions": {
+        "v1": 302
+      },
+      "groups": {
+        "default": {
+          "v1": 151
+        },
+        "beta": {
+          "v1": 151
+        }
+      },
+      "errors": 0
+    },
+    "switching": {
+      "requests": 65,
+      "versions": {
+        "v1": 38,
+        "v2": 27
+      },
+      "groups": {
+        "default": {
+          "v1": 33
+        },
+        "beta": {
+          "v1": 5,
+          "v2": 27
+        }
+      },
+      "errors": 0
+    },
+    "ab": {
+      "requests": 304,
+      "versions": {
+        "v2": 152,
+        "v1": 152
+      },
+      "groups": {
+        "beta": {
+          "v2": 152
+        },
+        "default": {
+          "v1": 152
+        }
+      },
+      "errors": 0
+    }
+  },
+  "verified": true
+}

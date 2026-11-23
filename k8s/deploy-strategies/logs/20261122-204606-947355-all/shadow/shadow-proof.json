@@ -1,0 +1,92 @@
+{
+  "client_responses": {
+    "requests": 303,
+    "versions": {
+      "v1": 303
+    },
+    "groups": {
+      "default": {
+        "v1": 303
+      }
+    },
+    "errors": 0
+  },
+  "mirrored_requests_in_v2_logs": 304,
+  "examples": [
+    {
+      "timestamp": "2026-11-22T15:51:32.905336+00:00",
+      "level": "INFO",
+      "logger": "APP.http",
+      "message": "HTTP request finished",
+      "service.name": "locals-backend",
+      "status": 200,
+      "duration_ms": 1.143,
+      "response_completed": true,
+      "request_id": "389b0bf1ba494625ac415742dbc2bfc8",
+      "method": "GET",
+      "path": "/api/v1/health/version",
+      "pod": "app-v2-68bd698d66-46zsq",
+      "version": "v2"
+    },
+    {
+      "timestamp": "2026-11-22T15:51:32.988615+00:00",
+      "level": "INFO",
+      "logger": "APP.http",
+      "message": "HTTP request finished",
+      "service.name": "locals-backend",
+      "status": 200,
+      "duration_ms": 1.057,
+      "response_completed": true,
+      "request_id": "0f50ca682639451c934ad9ba9abc13ca",
+      "method": "GET",
+      "path": "/api/v1/health/version",
+      "pod": "app-v2-68bd698d66-46zsq",
+      "version": "v2"
+    },
+    {
+      "timestamp": "2026-11-22T15:51:33.105789+00:00",
+      "level": "INFO",
+      "logger": "APP.http",
+      "message": "HTTP request finished",
+      "service.name": "locals-backend",
+      "status": 200,
+      "duration_ms": 1.029,
+      "response_completed": true,
+      "request_id": "c171a98850ef4cbbaf241304e402990e",
+      "method": "GET",
+      "path": "/api/v1/health/version",
+      "pod": "app-v2-68bd698d66-46zsq",
+      "version": "v2"
+    },
+    {
+      "timestamp": "2026-11-22T15:51:33.148224+00:00",
+      "level": "INFO",
+      "logger": "APP.http",
+      "message": "HTTP request finished",
+      "service.name": "locals-backend",
+      "status": 200,
+      "duration_ms": 1.017,
+      "response_completed": true,
+      "request_id": "c91437daeb4845d9a5a05b1ebf2045e2",
+      "method": "GET",
+      "path": "/api/v1/health/version",
+      "pod": "app-v2-68bd698d66-46zsq",
+      "version": "v2"
+    },
+    {
+      "timestamp": "2026-11-22T15:51:33.311635+00:00",
+      "level": "INFO",
+      "logger": "APP.http",
+      "message": "HTTP request finished",
+      "service.name": "locals-backend",
+      "status": 200,
+      "duration_ms": 1.24,
+      "response_completed": true,
+      "request_id": "bafc1236ed7047ba8bdb9048360364d8",
+      "method": "GET",
+      "path": "/api/v1/health/version",
+      "pod": "app-v2-68bd698d66-46zsq",
+      "version": "v2"
+    }
+  ]
+}

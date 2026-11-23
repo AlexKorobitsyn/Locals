@@ -1,0 +1,14 @@
+[
+  {
+    "panel": "RPS запросов версии по релизам",
+    "frames": 2,
+    "non_null_samples": 60,
+    "verified": true
+  },
+  {
+    "panel": "Доля v2 среди обработок backend, %",
+    "frames": 1,
+    "non_null_samples": 32,
+    "verified": true
+  }
+]
