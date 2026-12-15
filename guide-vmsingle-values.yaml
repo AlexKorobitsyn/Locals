@@ -47,6 +47,10 @@ server:
                     __meta_kubernetes_endpoint_port_name,
                 ]
               action: keep
+<<<<<<< Updated upstream
+=======
+              # namespace сервиса Kubernetes API не VictoriaMetrics.
+>>>>>>> Stashed changes
               regex: default;kubernetes;https
         - job_name: "kubernetes-nodes"
           scheme: https
