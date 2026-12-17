@@ -24,7 +24,7 @@ trap 'exit 130' INT
 trap 'exit 143' TERM
 if ! curl -fsS --max-time 2 "$GW" >/dev/null 2>&1; then
   SVC="$(kubectl get svc -n "$EG_NS" -l "gateway.envoyproxy.io/owning-gateway-namespace=$NS,gateway.envoyproxy.io/owning-gateway-name=$GATEWAY" -o jsonpath='{.items[0].metadata.name}')"
-  [[ -n "$SVC" ]] || { echo "Не найден Service Envoy для $NS/$GATEWAY" >&2; exit 1; }
+  [[ -n "$SVC" ]] || { echo "Нет Service Envoy для $NS/$GATEWAY" >&2; exit 1; }
   kubectl port-forward -n "$EG_NS" "svc/$SVC" "${LOCAL_PORT}:80" >"${LOG_FILE%.log}-port-forward.log" 2>&1 &
   PF_PID=$!
   ready=0
@@ -40,8 +40,8 @@ if ! curl -fsS --max-time 2 "$GW" >/dev/null 2>&1; then
 fi
 headers=()
 if [[ -n "$HEADER" ]]; then headers=(-H "$HEADER"); fi
-printf 'Трафик: %s | интервал %ss | лог: %s\n' "$GW" "$RATE" "$LOG_FILE"
-printf 'Ctrl+C — остановить генератор и только созданный им туннель.\n'
+printf 'Трафик: %s / интервал %ss / лог: %s\n' "$GW" "$RATE" "$LOG_FILE"
+printf 'Ctrl+C - остановить генератор и туннель.\n'
 i=0
 while :; do
   body="$(curl -sS --max-time 5 -w ' HTTP=%{http_code}' "${headers[@]}" "$GW" 2>&1)" || true

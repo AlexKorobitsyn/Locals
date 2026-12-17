@@ -115,7 +115,7 @@
         "type": "prometheus",
         "uid": "locals-victoriametrics"
       },
-      "description": "Средняя скорость прикладных HTTP-запросов к API за последние 5 минут. Включает запросы пользователей и пробера; /metrics и health-проверки исключены.",
+      "description": "Среднее кол-во HTTP-запросов к API за последние 5 минут. Включает запросы пользователей и пробера, а /metrics и health-проверки исключены.",
       "fieldConfig": {
         "defaults": {
           "color": {
@@ -258,7 +258,7 @@
         "type": "prometheus",
         "uid": "locals-victoriametrics"
       },
-      "description": "Средняя скорость прикладных HTTP-запросов к API за последние 5 минут по классам HTTP-статусов. Включает запросы пользователей и пробера; /metrics и health-проверки исключены.",
+      "description": "Среднее кол-во HTTP-запросов к API за последние 5 минут по СТАТУСАМ. Включает запросы пользователей и пробера, а /metrics и health-проверки исключены.",
       "fieldConfig": {
         "defaults": {
           "color": {
@@ -664,7 +664,7 @@
         "type": "prometheus",
         "uid": "locals-victoriametrics"
       },
-      "description": "Проврека  SLA через пробер. Сначала (kubectl -n locals scale deployment/prober --replicas=1)\nпорог 99%, окно 30 дней",
+      "description": "Проврека  SLA через пробер. Сначал (kubectl -n locals scale deployment/prober --replicas=1)\nпорог 99%, окно 30 дней",
       "fieldConfig": {
         "defaults": {
           "color": {
